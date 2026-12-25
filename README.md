@@ -1,1 +1,0 @@
-# HGSS Shiny Starter Scanner
